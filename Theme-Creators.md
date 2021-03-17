@@ -10,7 +10,7 @@ If you don't make Dashactyl themes or stop making Dashactyl themes, you will be 
 
 ### Here is a list of theme creators below: 
 
-| Name | Link | Free? | Paid? | Dashactyl Sponsor? |
+| Name | Link | Free? | Paid? | Sponsored? |
 | ------ | ------ | ------ | ------ | ------ |
 | Dashactyl Themes | https://discord.gg/2sYxk5Nxvn | ❌ | ✅ | ❌ |
 | Sway Services | https://discord.gg/yCKBvsUqzk | ❌ | ✅ | ❌ |
