@@ -14,3 +14,5 @@ If you don't make Dashactyl themes or stop making Dashactyl themes, you will be 
 | ------ | ------ | ------ | ------ | ------ |
 | Dashactyl Themes | https://discord.gg/2sYxk5Nxvn | ❌ | ✅ | ❌ |
 | Sway Services | https://discord.gg/yCKBvsUqzk | ❌ | ✅ | ❌ |
+
+You cannot be a sponsored Dashactyl theme creator currently.
