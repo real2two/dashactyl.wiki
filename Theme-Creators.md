@@ -1,5 +1,3 @@
-# Theme Creators
-
 There's a ton of theme creators out there.
 
 I decided to advertise these theme creators for me.
