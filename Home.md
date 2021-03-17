@@ -24,6 +24,10 @@ I, Two, do not give any support for this script, nor am responsible for any dama
 
 ***
 
+### Get themes by the community!
+
+Click [here](https://github.com/real2two/dashactyl/wiki/Theme-Creators) for more information.
+
 ### Unofficial documentations.
 
 The documentations are not well developed yet, so here are other useful community made documentations not made by Two:
