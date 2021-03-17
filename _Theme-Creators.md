@@ -1,0 +1,18 @@
+# Theme Creators
+
+There's a ton of theme creators out there.
+
+I decided to advertise these theme creators for me.
+
+DM Two on the Sirv Developments server, if you create Dashactyl themes and make Dashactyl themes.
+
+I will check if you make Dashactyl themes.
+
+If you don't make Dashactyl themes or stop making Dashactyl themes, you will be removed from this list.
+
+### Here is a list of theme creators below: 
+
+| Name | Link | Free? | Paid? |
+| ------ | ------ | ------ | ------ |
+| Dashactyl Themes | https://discord.gg/2sYxk5Nxvn | ❌ | ✅ |
+| Sway Services | https://discord.gg/yCKBvsUqzk | ❌ | ✅ |
