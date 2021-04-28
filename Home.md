@@ -12,7 +12,7 @@ Keep in mind, it only has a Discord OAuth2 currently.
 
 ### Customization
 
-You will need to edit `settings.yml` and `./themes/default/pages.json` in order to change the customization options.
+You will need to edit `settings.json` and `./themes/default/pages.json` in order to change the customization options.
 
 ***
 
