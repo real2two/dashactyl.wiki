@@ -18,7 +18,7 @@ You will need to edit `settings.json` and `./themes/default/pages.json` in order
 
 ### Community install scripts.
 
-Community install script: https://github.com/J0shh/dashactyl-installer
+Community install script: https://github.com/J0shh/dashactyl-installer (outdated)
 
 I, Two, do not give any support for this script, nor am responsible for any damages.
 
