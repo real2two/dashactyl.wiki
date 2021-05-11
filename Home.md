@@ -18,7 +18,7 @@ You will need to edit `settings.json` and `./themes/default/pages.json` in order
 
 ### Community install scripts.
 
-Community install script: https://github.com/J0shh/dashactyl-installer (outdated)
+~~Community install script: https://github.com/J0shh/dashactyl-installer~~ (outdated)
 
 I, Two, do not give any support for this script, nor am responsible for any damages.
 
@@ -32,7 +32,4 @@ Click [here](https://github.com/real2two/dashactyl/wiki/Theme-Creators) for more
 
 The documentations are not well developed yet, so here are other useful community made documentations not made by Two:
 
-| Community Documentation |
-| ----------------------- |
-| https://josh0086.gitbook.io/dashactyl/ |
-| https://docs.arkhost.xyz/ |
+[Requested to remove documentation links. There is better documentation in the works.]
