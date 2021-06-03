@@ -8,6 +8,11 @@ I will check if you make Dashactyl themes.
 
 If you don't make Dashactyl themes or stop making Dashactyl themes, you will be removed from this list.
 
+### Some free themes.
+
+Argon Theme: https://github.com/typicalGtaTG/dashactyl-argonTheme
+Material Theme: https://github.com/Bigbrain23/Dashactyl-Material-Theme
+
 ### Here is a list of theme creators below: 
 
 | Name | Link | Free? | Paid? | Sponsored? |
