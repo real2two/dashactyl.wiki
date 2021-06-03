@@ -1,3 +1,5 @@
+**No support for these themes will (probably) be given in Dashactyl's support server.**
+
 There's a ton of theme creators out there.
 
 I decided to advertise these theme creators for me.
@@ -11,6 +13,7 @@ If you don't make Dashactyl themes or stop making Dashactyl themes, you will be 
 ### Some free themes.
 
 Argon Theme: https://github.com/typicalGtaTG/dashactyl-argonTheme
+
 Material Theme: https://github.com/Bigbrain23/Dashactyl-Material-Theme
 
 ### Here is a list of theme creators below: 
