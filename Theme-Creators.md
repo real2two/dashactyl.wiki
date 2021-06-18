@@ -16,6 +16,8 @@ Argon Theme: https://github.com/typicalGtaTG/dashactyl-argonTheme
 
 Material Theme: https://github.com/Bigbrain23/Dashactyl-Material-Theme
 
+Soft UI Theme: https://github.com/manouel-dev/dashactyl-soft-ui-theme
+
 ### Here is a list of theme creators below: 
 
 | Name | Link | Free? | Paid? | Sponsored? |
