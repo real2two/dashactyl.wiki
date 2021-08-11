@@ -1,3 +1,7 @@
+API is completely being redone.
+
+***
+
 Dashactyl has an API, which can be used on billing panels to add an ordering system, or it can be used on Discord bots.
 
 This API would only work if you enable the API via settings.json.
