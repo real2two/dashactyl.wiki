@@ -1,6 +1,4 @@
-API is completely being redone.
-
-***
+# API is completely being redone. 
 
 Dashactyl has an API, which can be used on billing panels to add an ordering system, or it can be used on Discord bots.
 
