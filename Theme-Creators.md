@@ -4,11 +4,11 @@ There's a ton of theme creators out there.
 
 I decided to advertise these theme creators for me.
 
-DM Two on the Sirv Developments server, if you create Dashactyl themes and make Dashactyl themes.
+DM Two on the Dashactyl server, if you create Dashactyl themes and make Dashactyl themes.
 
 I will check if you make Dashactyl themes.
 
-If you don't make Dashactyl themes or stop making Dashactyl themes, you will be removed from this list.
+You will be removed from this list if you don't make Dashactyl themes or stop making Dashactyl themes.
 
 ### Some free themes.
 
