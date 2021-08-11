@@ -32,4 +32,4 @@ Click [here](https://github.com/real2two/dashactyl/wiki/Theme-Creators) for more
 
 The documentations are not well developed yet, so here are other useful community made documentations not made by Two:
 
-[Requested to remove documentation links. There is better documentation in the works.]
+https://docs.dashactyl.com/ - (unofficially official)
